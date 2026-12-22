@@ -1,4 +1,4 @@
-# Python style guide skills for AI coding agents
+# Python PEP-8 and PEP-257 style guide skills for AI coding agents
 
 Use these three skills to make your AI coding agent write, format, and review Python code by published style guides.
 
